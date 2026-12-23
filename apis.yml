@@ -1,0 +1,31 @@
+aid: zardix-com
+name: Zardix
+description: 'Zardix is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/zardix-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-23'
+modified: '2026-12-23'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://zardix.com
+- type: Documentation
+  url: https://zardix.com/agents
+x-submission-notes: 'OWNER SUBMISSION. Zardix serves verified eBay and TCGplayer prices for sealed Pokémon
+  TCG products. The API is a remote MCP server (Streamable HTTP, read-only, no key): https://zardix.com/mcp.
+  It is in the official MCP Registry as com.zardix/prices. llms.txt: https://zardix.com/llms.txt. Install
+  files: https://github'
+x-submission-probe: 2026-12-23 root 200 94821 0 -> zardix.com/; invented path 404; /openapi.json 404;
+  /llms.txt 200
